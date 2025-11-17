@@ -1,5 +1,5 @@
 {
-  "name": "llm-cat",
+  "name": "@hermesai/llm-cat",
   "version": "1.0.0",
   "description": "cat for LLMs",
   "main": "index.js",
