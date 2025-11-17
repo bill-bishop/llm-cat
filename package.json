@@ -1,0 +1,26 @@
+{
+  "name": "llm-cat",
+  "version": "1.0.0",
+  "description": "cat for LLMs",
+  "main": "index.js",
+  "bin": {
+    "llm-cat": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc -p .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "ai",
+    "llm",
+    "cat"
+  ],
+  "author": "Bill Bishop",
+  "license": "ISC",
+  "dependencies": {
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.25"
+  }
+}
